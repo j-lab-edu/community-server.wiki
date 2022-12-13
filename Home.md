@@ -9,7 +9,7 @@ https://gamsayeon.tistory.com/category/Community-Server
 ## 3. Post 게시글 Controller 개발
 ## 4. Post 게시글 검색
 ## 5. Redis 적용
-## 6. 관리자 기능 및 공지글 추가 기능
+## 6. Log4j2 라이브러리 적용
 ## 7. Junit5 테스트 코드 작성
 ## 8. 젠킨스 배포 자동
 ## 9. 성능 테스트
