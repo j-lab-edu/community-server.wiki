@@ -5,13 +5,15 @@ https://gamsayeon.tistory.com/category/Community-Server
 
 # 이슈
 ## 1. [프로젝트 생성](https://gamsayeon.tistory.com/28)
-## 2. 로그인 AOP 생성
-## 3. 게시글, 검색 API 개발
-## 4. Redis 적용
-## 5. Log4j2 설정
-## 6. Junit5 테스트 코드 작성
-## 7. 젠킨스 배포 자동
-## 8. 성능 테스트
-## 9. 모니터링 & 트러블 슈팅
+## 2. [JDBC, MyBatis를 이용한 Mysql 연동](https://gamsayeon.tistory.com/32)
+## 3. [로그인 AOP 적용](https://gamsayeon.tistory.com/29)
+## 4. [게시글, 검색 API 개발 (REDIS) 개발중](https://gamsayeon.tistory.com/30)
+## 5. [Log4j2 설정](https://gamsayeon.tistory.com/33)
+## 6. [Junit5 테스트 코드 작성](https://gamsayeon.tistory.com/34)
+## 7. [젠킨스 배포 자동](https://gamsayeon.tistory.com/35)
+## 8. [성능테스트](https://gamsayeon.tistory.com/31)
+## 9. [모니터링 & 트러블 슈팅](https://gamsayeon.tistory.com/36)
+## 10. [예외 처리 추가](https://gamsayeon.tistory.com/37)
+
 
 # 코드 컨벤션
