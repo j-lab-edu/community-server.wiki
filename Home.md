@@ -4,7 +4,7 @@ Welcome to the community-server wiki!
 https://gamsayeon.tistory.com/category/Community-Server
 
 # 이슈
-## 1. 프로젝트 생성
+## 1. [프로젝트 생성] : https://gamsayeon.tistory.com/28
 ## 2. 로그인 AOP 생성
 ## 3. 게시글, 검색 API 개발
 ## 4. Redis 적용
