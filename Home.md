@@ -20,9 +20,10 @@ https://gamsayeon.tistory.com/category/Community-Server
 # 코드 컨벤션
 |ID|기본규칙|예시|
 |------|---|---|
-|클래스|PascalCase|public class UserController{}|
-|인터페이스|PascalCase||
-|패키지 명|CamelCase||
+|클래스|PascalCase|public class UserController {}|
+|인터페이스|PascalCase|public interface UserService {}|
+|패키지 명|CamelCase|package com.communityserver.controller;|
+|열거형|PascalCase||
 |메소드|CamelCase||
 |프로퍼티|CamelCase||
 |전역변수|CamelCase||
