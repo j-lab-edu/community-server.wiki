@@ -18,14 +18,14 @@ https://gamsayeon.tistory.com/category/Community-Server
 ***
 
 # 코드 컨벤션
-|ID|기본규칙|예시|
+|ID|규칙|예시|
 |------|---|---|
 |클래스|PascalCase|public class UserController {}|
 |인터페이스|PascalCase|public interface UserService {}|
 |패키지 명|CamelCase|package com.communityserver.controller;|
-|열거형|PascalCase||
-|메소드|CamelCase||
+|열거형|PascalCase|public static enum UserType {}|
+|메소드|CamelCase|public int registre() {}|
 |프로퍼티|CamelCase||
 |전역변수|CamelCase||
 |지역변수|CamelCase||
-|상수|UpperCase||
+|상수|UpperCase, SnakeCase|private static final String LOGIN_MEMBER_ID;|
