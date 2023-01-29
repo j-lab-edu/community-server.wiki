@@ -14,3 +14,10 @@ https://gamsayeon.tistory.com/category/Community-Server
 ## 8. [성능테스트](https://gamsayeon.tistory.com/31)
 ## 9. [모니터링 & 트러블 슈팅](https://gamsayeon.tistory.com/36)
 ## 10. [예외 처리 추가](https://gamsayeon.tistory.com/37)
+
+코드 컨벤션
+|ID|기본규칙|예시|
+|------|---|---|
+|클래스|Pascal case|public class UserController{}|
+||||
+||||
