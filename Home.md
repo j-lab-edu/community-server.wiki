@@ -22,10 +22,10 @@ https://gamsayeon.tistory.com/category/Community-Server
 |------|---|---|
 |클래스|PascalCase|public class UserController {}|
 |인터페이스|PascalCase|public interface UserService {}|
-|패키지 명|CamelCase|package com.communityserver.controller;|
+|패키지 명|LowaerCase|package com.communityserver.controller;|
 |열거형|PascalCase|public static enum UserType {}|
 |메소드|CamelCase|public int registre() {}|
-|프로퍼티|CamelCase||
-|전역변수|CamelCase||
-|지역변수|CamelCase||
+|프로퍼티|LowerCase|spring.profiles.active = prod|
+|전역변수|CamelCase|private String id;|
+|지역변수|CamelCase|int userNumber;|
 |상수|UpperCase, SnakeCase|private static final String LOGIN_MEMBER_ID;|
