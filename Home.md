@@ -17,7 +17,7 @@ https://gamsayeon.tistory.com/category/Community-Server
 
 ***
 
-#코드 컨벤션
+# 코드 컨벤션
 |ID|기본규칙|예시|
 |------|---|---|
 |클래스|PascalCase|public class UserController{}|
