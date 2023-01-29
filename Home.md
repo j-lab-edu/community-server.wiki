@@ -21,5 +21,10 @@ https://gamsayeon.tistory.com/category/Community-Server
 |ID|기본규칙|예시|
 |------|---|---|
 |클래스|Pascal case|public class UserController{}|
-||||
-||||
+|인터페이스|||
+|패키지 명|||
+|메소드|||
+|프로퍼티|||
+|전역변수|||
+|지역변수|||
+|상수|||
