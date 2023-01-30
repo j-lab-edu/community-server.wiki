@@ -35,6 +35,8 @@ https://gamsayeon.tistory.com/category/Community-Server
 
 ex)
 if(idOverlapCheck(userDTO.getId())) {
+
     throw new DuplicateIdException("중복된 ID 입니다.");
+
 }
 
