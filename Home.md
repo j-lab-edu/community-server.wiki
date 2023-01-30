@@ -1,4 +1,4 @@
-Welcome to the community-server wiki!
+``Welcome to the community-server wiki!
 
 # 블로그 주소
 https://gamsayeon.tistory.com/category/Community-Server
@@ -34,9 +34,6 @@ https://gamsayeon.tistory.com/category/Community-Server
 1. K&R 스타일로 중괄호 선언한다. 줄 마지막에 '{'를 사용하고 블럭을 종료할 때는 새줄을 삽입하고 '}'를 사용하여 종료한다.
 
 ex)
-if(idOverlapCheck(userDTO.getId())) {
-
+`if(idOverlapCheck(userDTO.getId())) {
     throw new DuplicateIdException("중복된 ID 입니다.");
-
-}
-
+}`
