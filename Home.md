@@ -39,4 +39,14 @@ if(idOverlapCheck(userDTO.getId())) {
     throw new DuplicateIdException("중복된 ID 입니다.");
 }
 ```
-2. 
+2. 하나의 파일에 여러개의 다른 구조(기능, 등등)가 들어갈 경우 각각의 구조는 공백이나 주석을 통해서 구역이 구분되야 한다.
+ex)
+``` java
+public void signUp(){
+...
+}
+
+public void userLogin(){
+...
+}
+```
