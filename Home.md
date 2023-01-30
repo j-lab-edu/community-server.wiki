@@ -38,3 +38,5 @@ ex)
 if(idOverlapCheck(userDTO.getId())) { \n
     throw new DuplicateIdException("중복된 ID 입니다."); \n
 }
+```
+2. 
