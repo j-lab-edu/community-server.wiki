@@ -14,10 +14,10 @@ https://gamsayeon.tistory.com/category/Community-Server
 ## 8. [성능테스트](https://gamsayeon.tistory.com/31)
 ## 9. [모니터링 & 트러블 슈팅](https://gamsayeon.tistory.com/36)
 ## 10. [예외 처리 추가](https://gamsayeon.tistory.com/37)
-## 11. [예외 처리 추가](https://gamsayeon.tistory.com/45)
-## 12. [예외 처리 추가](https://gamsayeon.tistory.com/46)
-## 14. [예외 처리 추가](https://gamsayeon.tistory.com/47)
-## 15. [예외 처리 추가](https://gamsayeon.tistory.com/49)
+## 11. [Swagger 라이브러리를 사용하여 API 가이드 문서 작성](https://gamsayeon.tistory.com/45)
+## 12. [게시글 랭킹 집계 로직 추가](https://gamsayeon.tistory.com/46)
+## 14. [API 중 미비한 유효성 검사 추가](https://gamsayeon.tistory.com/47)
+## 15. [도커 도입](https://gamsayeon.tistory.com/49)
 
 ***
 
