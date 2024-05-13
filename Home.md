@@ -1,7 +1,7 @@
 ``Welcome to the community-server wiki!
 
 # 블로그 주소
-https://gamsayeon.tistory.com/category/Community-Server
+https://gamsayeon.tistory.com/category/Toy%20Project/Community-Server
 
 # 이슈
 ## 1. [프로젝트 생성](https://gamsayeon.tistory.com/28)
